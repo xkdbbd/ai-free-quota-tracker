@@ -1,0 +1,17 @@
+{
+  "updated": "2026-12-14",
+  "note": "Rules verified against official pages/help docs on the updated date. Free quotas change often; always check the platform account page before relying on a number.",
+  "platforms": [
+    {"name":"即梦 Jimeng","company":"字节跳动","category":"video/image","url":"https://jimeng.jianying.com","free_quota":"每日登录赠送积分（官方不公布数量）","reset":"daily","expires":"当日24:00清零","claim":"login","accumulates":false,"login":"手机号验证码/抖音扫码","region":"CN"},
+    {"name":"PixVerse","company":"爱诗科技","category":"video","url":"https://pixverse.ai","free_quota":"30 credits/天","reset":"daily","expires":"当天过期，北京时间08:00后首次登录发放","claim":"login","accumulates":false,"login":"邮箱/Google","region":"global"},
+    {"name":"哩布哩布 LiblibAI","company":"LiblibAI","category":"image/video","url":"https://www.liblib.art","free_quota":"每日登录20积分（约40图/2视频）","reset":"daily","expires":"当天23:59到期","claim":"login","accumulates":false,"login":"手机号验证码","region":"CN"},
+    {"name":"魔搭 ModelScope","company":"阿里巴巴","category":"api/gpu","url":"https://modelscope.cn","free_quota":"每日登录200魔粒，绑定阿里云+50","reset":"daily","expires":"当日有效","claim":"login","accumulates":false,"login":"阿里云/手机号","region":"CN"},
+    {"name":"Leonardo","company":"Leonardo.Ai","category":"image","url":"https://leonardo.ai","free_quota":"150 Fast Tokens/天","reset":"daily","expires":"24小时重置不结转","claim":"auto","accumulates":false,"login":"邮箱/Google","region":"global"},
+    {"name":"Krea","company":"Krea","category":"image/video","url":"https://www.krea.ai","free_quota":"官方称100 units/天（待实测）","reset":"daily","expires":"每日refill","claim":"auto","accumulates":false,"login":"邮箱/Google","region":"global"},
+    {"name":"可灵 Kling","company":"快手","category":"video","url":"https://klingai.com","free_quota":"无每日免费；非会员每月手动领惊喜体验包","reset":"monthly","expires":"领取后1个月有效","claim":"manual","accumulates":false,"login":"手机号/快手/微信","region":"CN"},
+    {"name":"海螺 Hailuo","company":"MiniMax","category":"video","url":"https://hailuoai.com","free_quota":"仅新用户一次性试用包","reset":"once","expires":"发放后3天过期","claim":"signup","accumulates":false,"login":"手机号","region":"CN"},
+    {"name":"火山方舟","company":"字节跳动","category":"api","url":"https://console.volcengine.com/ark","free_quota":"每模型一次性50万token，无每日签到","reset":"once","expires":"以控制台为准","claim":"manual","accumulates":false,"login":"火山引擎账号","region":"CN"},
+    {"name":"Vidu","company":"生数科技","category":"video","url":"https://www.vidu.com","free_quota":"签到积分数量/有效期官方不公布（待实测）","reset":"unknown","expires":"unknown","claim":"unknown","accumulates":false,"login":"手机号/微信","region":"CN"},
+    {"name":"通义万相","company":"阿里巴巴","category":"video/image","url":"https://wan.video","free_quota":"签到积分规则官方不公布（待实测）","reset":"unknown","expires":"unknown","claim":"unknown","accumulates":false,"login":"阿里账号","region":"CN"}
+  ]
+}
