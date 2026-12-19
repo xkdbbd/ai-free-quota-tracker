@@ -3,12 +3,12 @@
 追踪主流 AI 平台（视频 / 生图 / API）的免费额度规则：每天给多少、怎么领、什么时候清零、能不能攒。
 Tracks free-tier rules of major AI platforms (video / image / API): daily quota, how to claim, when it expires, whether it accumulates.
 
-**核心发现（2026-12-14 核实）：没有一家能靠每日领取攒余额——每日额度全部当天清零。**
-**Key finding (verified 2026-12-14): no platform lets daily claims accumulate — every daily quota expires the same day.**
+**核心发现（2026-12-18 复核）：图像/视频类平台的每日额度基本当天清零、攒不住；但签到制的豆包电脑版和 Trae 国内版是例外，赠送额度约 30 天有效、能攒约一个月。**
+**Key finding (verified 2026-12-18): daily quotas on image/video platforms expire the same day and cannot accumulate; check-in based Doubao (desktop) and Trae (CN) are exceptions — granted credits stay valid for about 30 days.**
 
-正确用法：要用那天先登录触发当日额度；每月一次的（如可灵体验包）设日历提醒。每天打卡囤分是白费功夫。
+正确用法：当天清零的要用那天先登录触发；每月一次的（如可灵体验包）设日历提醒；豆包/Trae 这类能攒的，值得每天在电脑端顺手签到。
 
-## 规则一览（2026-12-14 核实）
+## 规则一览（2026-12-18 核实）
 
 | 平台 | 公司 | 免费额度 | 重置 | 领取方式 | 过期 |
 |---|---|---|---|---|---|
@@ -23,6 +23,8 @@ Tracks free-tier rules of major AI platforms (video / image / API): daily quota,
 | 火山方舟 | 字节跳动 | 每模型一次性50万token | 一次性 | 手动开通 | 以控制台为准 |
 | Vidu | 生数科技 | 签到规则官方不公布（待实测） | 待核实 | 待核实 | 待核实 |
 | 通义万相 | 阿里巴巴 | 签到规则官方不公布（待实测） | 待核实 | 待核实 | 待核实 |
+| 豆包 Doubao（电脑版） | 字节跳动 | 每日签到 200 额度、周一翻倍，30 天累计约 8,800 | 每日 | 电脑版签到弹窗/侧边栏 | 赠送额度 30 天有效 |
+| Trae（国内版） | 字节跳动 | 免费用户每日签到 50 积分；每月登录另领 500；新用户一次性 1,500 | 每日 | PC 端头像菜单签到 | 每笔 31 个自然日 |
 
 机器可读数据：`data/platforms.json`（含登录方式、地区、官网链接）。
 
