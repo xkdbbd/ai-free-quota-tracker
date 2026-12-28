@@ -3,12 +3,12 @@
 追踪主流 AI 平台（视频 / 生图 / API）的免费额度规则：每天给多少、怎么领、什么时候清零、能不能攒。
 Tracks free-tier rules of major AI platforms (video / image / API): daily quota, how to claim, when it expires, whether it accumulates.
 
-**核心发现（2026-12-21 复核）：图像/视频类平台的每日额度基本当天清零、攒不住；但签到制的豆包电脑版和 Trae 国内版是例外，赠送额度约 30 天有效、能攒约一个月。**
-**Key finding (verified 2026-12-21): daily quotas on image/video platforms expire the same day and cannot accumulate; check-in based Doubao (desktop) and Trae (CN) are exceptions — granted credits stay valid for about 30 days.**
+**核心发现（2026-12-28 复核）：图像/视频类平台的每日额度基本当天清零、攒不住；但签到制的豆包电脑版和 Trae 国内版是例外，赠送额度约 30 天有效、能攒约一个月。**
+**Key finding (verified 2026-12-28): daily quotas on image/video platforms expire the same day and cannot accumulate; check-in based Doubao (desktop) and Trae (CN) are exceptions — granted credits stay valid for about 30 days.**
 
 正确用法：当天清零的要用那天先登录触发；每月一次的（如可灵体验包）设日历提醒；豆包/Trae 这类能攒的，值得每天在电脑端顺手签到。
 
-## 规则一览（2026-12-21 核实）
+## 规则一览（2026-12-28 核实）
 
 | 平台 | 公司 | 免费额度 | 重置 | 领取方式 | 过期 |
 |---|---|---|---|---|---|
